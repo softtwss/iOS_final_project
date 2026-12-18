@@ -1,0 +1,481 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06037F458FF30540CAC64A45 /* UIColor+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1766855D18F6B8642212052; };
+		0A572F5C11F946D4D8B653D2 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = E63EE61C7C93B5552686152F /* Kingfisher */; };
+		1706747E1B9C2FA4C2216242 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6B12A1AEB13CE5E23E70496B; };
+		193EBC4B17CDBFBA509669D5 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 707D81D78CC50AC3128C1A33; };
+		25C92FC636BA39D3C7583ACC /* PlanetFilterOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CD5DFBC98241730B650D9BB; };
+		2D3F6D4CF9F7202F1C781933 /* PlanetOrbView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E558B55C5E0DDE113332B65F; };
+		340EC4AA4904F9C8F4728EFC /* StatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCDF1701708D1EE6505D6E02; };
+		38FFA367C31768DB2A51B6DB /* DailyMessageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0291C9132E9FF4D6EC085964; };
+		3A54FB9442F2784C4E0EFBFF /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD327BF122EB30239E5B172; };
+		3B66C5369A7DBEE3C038EE97 /* URL+Secure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8813C017855DF4E5E8FE0602; };
+		3F035A56D757A1BE306AE7DE /* FavoriteCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF2190D3C313B22C8645AAA; };
+		4099486F5FCB9770DFC2E73F /* Planet+Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32F8164C8C5340E7007A3C61; };
+		496CD42C6574AAAC022CBBEF /* DateFormatter+API.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3F59F5418C3B6FF23FB19CB; };
+		49802CF5B893823B26B2C393 /* APODItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A936AD04273FCB2A81021AF; };
+		4AE10FA6D6A6BFF577BC2450 /* PlanetFilterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C77EE3A21599F6F509F909A; };
+		5350FF78E4E6560B60AB72C8 /* PlanetCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38081B398BFE31B5E43B4E4F; };
+		59A347042289A95D73EA87D4 /* StatRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF9A7A168C76E5C619292C2D; };
+		6250E957D606D51D298FE886 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BEB79064C0E5D42C0138D95F; };
+		627FB498B59AC594310BDFB8 /* PlanetService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E884D66629F7A1FA04E2F19; };
+		6DBC8FDB8AFB88359DD4EB61 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6064B29454D61689BC17563F; };
+		7B9F5317C9A451B937F4B53B /* UIImageView+Remote.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECAB64D3A6D3E3E804AF80FC; };
+		7F3323335C289E3CA1EB9EF0 /* UIViewController+Navigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 735BEA056FDC955B7DD6CB2B; };
+		95BAF7A95B4918DE65F6ECE4 /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34193E24A2A1D9ECEF5EFDDA; };
+		A23463F5BA77D6779A2D4C27 /* MainTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80AE09207BE37504F4EAAFA2; };
+		A6B19ED4EB58E8A075E16CDC /* SpaceDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86DAECF5E64EB3BAB06268CE; };
+		ABDB4F6878B1ACA6B85BBACB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 05D80F9E98F0848D037EC2FA; };
+		AD7082DF35AC0E31012F055F /* PlanetDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9BEE6049A65E72C1D5224EC; };
+		BE543F6826B7B7FCC45E9D99 /* APODService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9034BFFB8179D9184BBF6A31; };
+		C315FB5D76A39BCB0450A634 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0240F63E68F2E7F60EAF769A; };
+		C7841047A80AD603522709AA /* FavoritesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E34E30362FDE8A6EA02F62; };
+		CF5EB17B23BF747EBACC8DF8 /* FavoritesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BB8BF8C08A79751A7883697; };
+		D91C3CF4F4C2481C2838A7A7 /* AppStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF0734A898208D51059F19D; };
+		DC41BB242B9D98E5FF00DB52 /* CalendarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68A8EEED7494F771F5F539C4; };
+		DF9663415F60990A68D5499D /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BDE0F63A475B3CE78032FF0; };
+		E1C68D6878C9CA5814FD8C14 /* Planet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89226459FAA91B340E653B16; };
+		E5A527D068CA1766BA901681 /* PlanetsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41B537A2106CE4C662EDB9A8; };
+		E812503E7CDB660FF7FB3A3F /* ContentLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21A03A9DF4EC83D2D86EEBB0; };
+		FCFBD848414461C35FE9BC87 /* GradientView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80D36AD7829FEAA6FBF0C63A; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0240F63E68F2E7F60EAF769A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0291C9132E9FF4D6EC085964 /* DailyMessageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyMessageViewController.swift; sourceTree = "<group>"; };
+		05D80F9E98F0848D037EC2FA /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		0C77EE3A21599F6F509F909A /* PlanetFilterViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanetFilterViewController.swift; sourceTree = "<group>"; };
+		2029A639DD8022543C17416B /* DearUniverse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DearUniverse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		21A03A9DF4EC83D2D86EEBB0 /* ContentLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentLibrary.swift; sourceTree = "<group>"; };
+		2942C6AE58CC1704BD36BD48 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		2FD327BF122EB30239E5B172 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		32F8164C8C5340E7007A3C61 /* Planet+Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Planet+Formatting.swift"; sourceTree = "<group>"; };
+		34193E24A2A1D9ECEF5EFDDA /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIError.swift; sourceTree = "<group>"; };
+		38081B398BFE31B5E43B4E4F /* PlanetCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanetCell.swift; sourceTree = "<group>"; };
+		3BDE0F63A475B3CE78032FF0 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		41B537A2106CE4C662EDB9A8 /* PlanetsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanetsViewController.swift; sourceTree = "<group>"; };
+		5F3C98C5B1CB77B673135C9C /* Secrets.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.example.xcconfig; sourceTree = "<group>"; };
+		6064B29454D61689BC17563F /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		68A8EEED7494F771F5F539C4 /* CalendarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewController.swift; sourceTree = "<group>"; };
+		6B12A1AEB13CE5E23E70496B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6BB8BF8C08A79751A7883697 /* FavoritesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesViewController.swift; sourceTree = "<group>"; };
+		707D81D78CC50AC3128C1A33 /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		735BEA056FDC955B7DD6CB2B /* UIViewController+Navigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Navigation.swift"; sourceTree = "<group>"; };
+		770C5B730A8FBE3C009C5372 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7E884D66629F7A1FA04E2F19 /* PlanetService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanetService.swift; sourceTree = "<group>"; };
+		80AE09207BE37504F4EAAFA2 /* MainTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBarController.swift; sourceTree = "<group>"; };
+		80D36AD7829FEAA6FBF0C63A /* GradientView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientView.swift; sourceTree = "<group>"; };
+		83E34E30362FDE8A6EA02F62 /* FavoritesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesStore.swift; sourceTree = "<group>"; };
+		86DAECF5E64EB3BAB06268CE /* SpaceDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpaceDetailViewController.swift; sourceTree = "<group>"; };
+		8813C017855DF4E5E8FE0602 /* URL+Secure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "URL+Secure.swift"; sourceTree = "<group>"; };
+		89226459FAA91B340E653B16 /* Planet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Planet.swift; sourceTree = "<group>"; };
+		8A936AD04273FCB2A81021AF /* APODItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APODItem.swift; sourceTree = "<group>"; };
+		9034BFFB8179D9184BBF6A31 /* APODService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APODService.swift; sourceTree = "<group>"; };
+		9CD5DFBC98241730B650D9BB /* PlanetFilterOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanetFilterOptions.swift; sourceTree = "<group>"; };
+		ACF0734A898208D51059F19D /* AppStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStats.swift; sourceTree = "<group>"; };
+		B9BEE6049A65E72C1D5224EC /* PlanetDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanetDetailViewController.swift; sourceTree = "<group>"; };
+		BEB79064C0E5D42C0138D95F /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		DCDF1701708D1EE6505D6E02 /* StatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusView.swift; sourceTree = "<group>"; };
+		DF9A7A168C76E5C619292C2D /* StatRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatRowView.swift; sourceTree = "<group>"; };
+		E1766855D18F6B8642212052 /* UIColor+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Theme.swift"; sourceTree = "<group>"; };
+		E558B55C5E0DDE113332B65F /* PlanetOrbView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanetOrbView.swift; sourceTree = "<group>"; };
+		ECAB64D3A6D3E3E804AF80FC /* UIImageView+Remote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIImageView+Remote.swift"; sourceTree = "<group>"; };
+		EDF2190D3C313B22C8645AAA /* FavoriteCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteCell.swift; sourceTree = "<group>"; };
+		F3F59F5418C3B6FF23FB19CB /* DateFormatter+API.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateFormatter+API.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07D852466CA0BD085B0AFB3B /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				F3F59F5418C3B6FF23FB19CB /* DateFormatter+API.swift */,
+				E1766855D18F6B8642212052 /* UIColor+Theme.swift */,
+				ECAB64D3A6D3E3E804AF80FC /* UIImageView+Remote.swift */,
+				735BEA056FDC955B7DD6CB2B /* UIViewController+Navigation.swift */,
+				8813C017855DF4E5E8FE0602 /* URL+Secure.swift */,
+			);
+			path = Extensions; sourceTree = "<group>";
+		};
+		2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2029A639DD8022543C17416B /* DearUniverse.app */,
+			);
+			name = Products; sourceTree = "<group>";
+		};
+		38DF21AEF4612506D6BE5CBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EDF2190D3C313B22C8645AAA /* FavoriteCell.swift */,
+				80D36AD7829FEAA6FBF0C63A /* GradientView.swift */,
+				38081B398BFE31B5E43B4E4F /* PlanetCell.swift */,
+				E558B55C5E0DDE113332B65F /* PlanetOrbView.swift */,
+				DF9A7A168C76E5C619292C2D /* StatRowView.swift */,
+				DCDF1701708D1EE6505D6E02 /* StatusView.swift */,
+			);
+			path = Views; sourceTree = "<group>";
+		};
+		518DA81DB9B99529C0C0AEBE /*  */ = {
+			isa = PBXGroup;
+			children = (
+				F1F38C868038208369CDA7E8 /* DearUniverse */,
+				BD13AA3ACFF3D0C2ED6E4720 /* Config */,
+				2F3A6B1E78F896718625FF06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		609874F33224C0C09F1FEE42 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				34193E24A2A1D9ECEF5EFDDA /* APIError.swift */,
+				9034BFFB8179D9184BBF6A31 /* APODService.swift */,
+				2FD327BF122EB30239E5B172 /* AppConfig.swift */,
+				ACF0734A898208D51059F19D /* AppStats.swift */,
+				21A03A9DF4EC83D2D86EEBB0 /* ContentLibrary.swift */,
+				83E34E30362FDE8A6EA02F62 /* FavoritesStore.swift */,
+				707D81D78CC50AC3128C1A33 /* NetworkClient.swift */,
+				7E884D66629F7A1FA04E2F19 /* PlanetService.swift */,
+			);
+			path = Services; sourceTree = "<group>";
+		};
+		887A6F90336FF23D95C3914B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BEB79064C0E5D42C0138D95F /* Main.storyboard */,
+				05D80F9E98F0848D037EC2FA /* LaunchScreen.storyboard */,
+				6B12A1AEB13CE5E23E70496B /* Assets.xcassets */,
+			);
+			path = Resources; sourceTree = "<group>";
+		};
+		A1C86A29E589D48EC70B6A32 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8A936AD04273FCB2A81021AF /* APODItem.swift */,
+				32F8164C8C5340E7007A3C61 /* Planet+Formatting.swift */,
+				89226459FAA91B340E653B16 /* Planet.swift */,
+				9CD5DFBC98241730B650D9BB /* PlanetFilterOptions.swift */,
+			);
+			path = Models; sourceTree = "<group>";
+		};
+		AC87D5FB01B08A390C3AE8F9 /* SupportingFiles */ = {
+			isa = PBXGroup;
+			children = (
+				770C5B730A8FBE3C009C5372 /* Info.plist */,
+			);
+			path = SupportingFiles; sourceTree = "<group>";
+		};
+		BD13AA3ACFF3D0C2ED6E4720 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				2942C6AE58CC1704BD36BD48 /* Config.xcconfig */,
+				5F3C98C5B1CB77B673135C9C /* Secrets.example.xcconfig */,
+			);
+			path = Config; sourceTree = "<group>";
+		};
+		D1D0524B025E57AFFF263442 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0240F63E68F2E7F60EAF769A /* AppDelegate.swift */,
+			);
+			path = App; sourceTree = "<group>";
+		};
+		E02546C9813A6B9CD132897B /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				68A8EEED7494F771F5F539C4 /* CalendarViewController.swift */,
+				0291C9132E9FF4D6EC085964 /* DailyMessageViewController.swift */,
+				6BB8BF8C08A79751A7883697 /* FavoritesViewController.swift */,
+				3BDE0F63A475B3CE78032FF0 /* HomeViewController.swift */,
+				80AE09207BE37504F4EAAFA2 /* MainTabBarController.swift */,
+				B9BEE6049A65E72C1D5224EC /* PlanetDetailViewController.swift */,
+				0C77EE3A21599F6F509F909A /* PlanetFilterViewController.swift */,
+				41B537A2106CE4C662EDB9A8 /* PlanetsViewController.swift */,
+				6064B29454D61689BC17563F /* ProfileViewController.swift */,
+				86DAECF5E64EB3BAB06268CE /* SpaceDetailViewController.swift */,
+			);
+			path = ViewControllers; sourceTree = "<group>";
+		};
+		F1F38C868038208369CDA7E8 /* DearUniverse */ = {
+			isa = PBXGroup;
+			children = (
+				D1D0524B025E57AFFF263442 /* App */,
+				A1C86A29E589D48EC70B6A32 /* Models */,
+				609874F33224C0C09F1FEE42 /* Services */,
+				07D852466CA0BD085B0AFB3B /* Extensions */,
+				38DF21AEF4612506D6BE5CBE /* Views */,
+				E02546C9813A6B9CD132897B /* ViewControllers */,
+				887A6F90336FF23D95C3914B /* Resources */,
+				AC87D5FB01B08A390C3AE8F9 /* SupportingFiles */,
+			);
+			path = DearUniverse; sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7CC421A1DDB28E78FC2224AF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A572F5C11F946D4D8B653D2 /* Kingfisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F964B4AC93F8CB0399137DF2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6250E957D606D51D298FE886 /* Main.storyboard in Resources */,
+				ABDB4F6878B1ACA6B85BBACB /* LaunchScreen.storyboard in Resources */,
+				1706747E1B9C2FA4C2216242 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		303CCE6304B962FDAF287552 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C315FB5D76A39BCB0450A634 /* AppDelegate.swift in Sources */,
+				49802CF5B893823B26B2C393 /* APODItem.swift in Sources */,
+				4099486F5FCB9770DFC2E73F /* Planet+Formatting.swift in Sources */,
+				E1C68D6878C9CA5814FD8C14 /* Planet.swift in Sources */,
+				25C92FC636BA39D3C7583ACC /* PlanetFilterOptions.swift in Sources */,
+				95BAF7A95B4918DE65F6ECE4 /* APIError.swift in Sources */,
+				BE543F6826B7B7FCC45E9D99 /* APODService.swift in Sources */,
+				3A54FB9442F2784C4E0EFBFF /* AppConfig.swift in Sources */,
+				D91C3CF4F4C2481C2838A7A7 /* AppStats.swift in Sources */,
+				E812503E7CDB660FF7FB3A3F /* ContentLibrary.swift in Sources */,
+				C7841047A80AD603522709AA /* FavoritesStore.swift in Sources */,
+				193EBC4B17CDBFBA509669D5 /* NetworkClient.swift in Sources */,
+				627FB498B59AC594310BDFB8 /* PlanetService.swift in Sources */,
+				496CD42C6574AAAC022CBBEF /* DateFormatter+API.swift in Sources */,
+				06037F458FF30540CAC64A45 /* UIColor+Theme.swift in Sources */,
+				7B9F5317C9A451B937F4B53B /* UIImageView+Remote.swift in Sources */,
+				7F3323335C289E3CA1EB9EF0 /* UIViewController+Navigation.swift in Sources */,
+				3B66C5369A7DBEE3C038EE97 /* URL+Secure.swift in Sources */,
+				3F035A56D757A1BE306AE7DE /* FavoriteCell.swift in Sources */,
+				FCFBD848414461C35FE9BC87 /* GradientView.swift in Sources */,
+				5350FF78E4E6560B60AB72C8 /* PlanetCell.swift in Sources */,
+				2D3F6D4CF9F7202F1C781933 /* PlanetOrbView.swift in Sources */,
+				59A347042289A95D73EA87D4 /* StatRowView.swift in Sources */,
+				340EC4AA4904F9C8F4728EFC /* StatusView.swift in Sources */,
+				DC41BB242B9D98E5FF00DB52 /* CalendarViewController.swift in Sources */,
+				38FFA367C31768DB2A51B6DB /* DailyMessageViewController.swift in Sources */,
+				CF5EB17B23BF747EBACC8DF8 /* FavoritesViewController.swift in Sources */,
+				DF9663415F60990A68D5499D /* HomeViewController.swift in Sources */,
+				A23463F5BA77D6779A2D4C27 /* MainTabBarController.swift in Sources */,
+				AD7082DF35AC0E31012F055F /* PlanetDetailViewController.swift in Sources */,
+				4AE10FA6D6A6BFF577BC2450 /* PlanetFilterViewController.swift in Sources */,
+				E5A527D068CA1766BA901681 /* PlanetsViewController.swift in Sources */,
+				6DBC8FDB8AFB88359DD4EB61 /* ProfileViewController.swift in Sources */,
+				A6B19ED4EB58E8A075E16CDC /* SpaceDetailViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* DearUniverse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 29558535A58E48B54399819B;
+			buildPhases = (
+				303CCE6304B962FDAF287552 /* Sources */,
+				7CC421A1DDB28E78FC2224AF /* Frameworks */,
+				F964B4AC93F8CB0399137DF2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DearUniverse;
+			packageProductDependencies = (
+				E63EE61C7C93B5552686152F /* Kingfisher */,
+			);
+			productName = DearUniverse;
+			productReference = 2029A639DD8022543C17416B;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F72CF5329F6CB55C2A8467D4;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			packageReferences = (
+				CF37F759D7D0A3FB274A703F /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* DearUniverse */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		038CE5F9D645F2DABC3BB617 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DearUniverse/SupportingFiles/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DearUniverse;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		06DB87319F2818D2126BDA3E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2942C6AE58CC1704BD36BD48 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		968426D8A36492C5C326175F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DearUniverse/SupportingFiles/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DearUniverse;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		EAEC4ABA75D5863313556F12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2942C6AE58CC1704BD36BD48 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		29558535A58E48B54399819B /* Build configuration list for PBXNativeTarget "DearUniverse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				968426D8A36492C5C326175F /* Debug */,
+				038CE5F9D645F2DABC3BB617 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F72CF5329F6CB55C2A8467D4 /* Build configuration list for PBXProject "DearUniverse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				06DB87319F2818D2126BDA3E /* Debug */,
+				EAEC4ABA75D5863313556F12 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CF37F759D7D0A3FB274A703F /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E63EE61C7C93B5552686152F /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF37F759D7D0A3FB274A703F /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

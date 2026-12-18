@@ -1,0 +1,21 @@
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Secrets (never commit API keys)
+Config/Secrets.xcconfig
+
+# NOTE: Package.resolved is intentionally NOT ignored; the course requires it to be committed.

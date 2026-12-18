@@ -1,0 +1,8 @@
+// Default (public) configuration. Safe to commit.
+// NASA's shared DEMO_KEY works out of the box but has a small request limit.
+NASA_API_KEY = DEMO_KEY
+// The Solar System OpenData API needs a free key: https://api.le-systeme-solaire.net/generatekey.html
+SOLAR_SYSTEM_API_KEY =
+
+// Personal keys live in Secrets.xcconfig, which is git-ignored. Copy Secrets.example.xcconfig to create it.
+#include? "Secrets.xcconfig"
