@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+ <div align="center">
 
 # ✦ DearUniverse ✦
 
@@ -7,14 +7,13 @@
 
 
 
-\
 
 
 **iOS Development · Final Project · 2026**
 
 [Features](#features) · [Screenshots](#screenshots) · [Demo](#demo-video) · [Architecture](#architecture) · [Team](#team)
 
-\</div>
+</div>
 
 ---
 
@@ -24,11 +23,11 @@ DearUniverse is a native iOS application that brings astronomy and daily inspira
 
 Discover real astronomical images from NASA, explore the Solar System, travel through astronomical discoveries by date, save your favorite moments and receive inspirational messages in a peaceful, space-themed environment.
 
-\<p align="center">
-&#x20; \<img src="screenshots/home.png" width="240" alt="Home">
-&#x20; \<img src="screenshots/daily_message.png" width="240" alt="Daily Message">
-&#x20; \<img src="screenshots/planets.png" width="240" alt="Planets">
-\</p>
+<p align="center">
+  <img src="screenshots/home.png" width="240" alt="Home">
+  <img src="screenshots/daily_message.png" width="240" alt="Daily Message">
+  <img src="screenshots/planets.png" width="240" alt="Planets">
+</p>
 
 ## ✨ Features
 
@@ -54,51 +53,51 @@ Discover real astronomical images from NASA, explore the Solar System, travel th
 
 |                      Home                     |                      Space                     |                      Recent Discoveries                     |
 | :-------------------------------------------: | :--------------------------------------------: | :---------------------------------------------------------: |
-| \<img src="screenshots/home.png" width="240"> | \<img src="screenshots/space.png" width="240"> | \<img src="screenshots/recent_discoveries.png" width="240"> |
+| <img src="screenshots/home.png" width="240"> | <img src="screenshots/space.png" width="240"> | <img src="screenshots/recent_discoveries.png" width="240"> |
 
 ### Calendar & Astronomy Details
 
 |                      Calendar                     |                      Date Selection                     |                     Discovery Details                     |
 | :-----------------------------------------------: | :-----------------------------------------------------: | :-------------------------------------------------------: |
-| \<img src="screenshots/calendar.png" width="240"> | \<img src="screenshots/calendar_dates.png" width="240"> | \<img src="screenshots/calendar_details.png" width="240"> |
+| <img src="screenshots/calendar.png" width="240"> | <img src="screenshots/calendar_dates.png" width="240"> | <img src="screenshots/calendar_details.png" width="240"> |
 
 ### Explore the Universe
 
 |               Astronomical Discovery               |                 Planet Catalogue                 |                  Planet Details                  |
 | :------------------------------------------------: | :----------------------------------------------: | :----------------------------------------------: |
-| \<img src="screenshots/calendar1.png" width="240"> | \<img src="screenshots/planets.png" width="240"> | \<img src="screenshots/explore.png" width="240"> |
+| <img src="screenshots/calendar1.png" width="240"> | <img src="screenshots/planets.png" width="240"> | <img src="screenshots/explore.png" width="240"> |
 
 ### Daily Inspiration & Saved Discoveries
 
 |                      Daily Message                     |                       Revealed Message                      |                      Saved                     |
 | :----------------------------------------------------: | :---------------------------------------------------------: | :--------------------------------------------: |
-| \<img src="screenshots/daily_message.png" width="240"> | \<img src="screenshots/your_daily_message.png" width="240"> | \<img src="screenshots/saved.png" width="240"> |
+| <img src="screenshots/daily_message.png" width="240"> | <img src="screenshots/your_daily_message.png" width="240"> | <img src="screenshots/saved.png" width="240"> |
 
 ### Personal Profile
 
 |                      Profile                     |               Profile Customization               |
 | :----------------------------------------------: | :-----------------------------------------------: |
-| \<img src="screenshots/profile.png" width="240"> | \<img src="screenshots/profile1.png" width="240"> |
+| <img src="screenshots/profile.png" width="240"> | <img src="screenshots/profile1.png" width="240"> |
 
 ### Loading, Error & Recovery
 
 |                      Loading                     |                      Error                     |                      Retry                     |
 | :----------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| \<img src="screenshots/loading.png" width="240"> | \<img src="screenshots/error.png" width="240"> | \<img src="screenshots/retry.png" width="240"> |
+| <img src="screenshots/loading.png" width="240"> | <img src="screenshots/error.png" width="240"> | <img src="screenshots/retry.png" width="240"> |
 
 ---
 
 ## 🎬 Demo Video
 
-\<div align="center">
+<div align="center">
 
-\<a href="recording/Simulator%20Screen%20Recording%20-%20iPhone%2017%20Pro%20-%202026-12-19%20at%2010.18.06.mov">   \<img src="screenshots/home.png" width="220" alt="DearUniverse Demo"> \</a>
+<a href="recording/Simulator%20Screen%20Recording%20-%20iPhone%2017%20Pro%20-%202026-12-19%20at%2010.18.06.mov">   <img src="screenshots/home.png" width="220" alt="DearUniverse Demo"> </a>
 
 ### [▶ Watch DearUniverse in Action](recording/Simulator%20Screen%20Recording%20-%20iPhone%2017%20Pro%20-%202026-12-19%20at%2010.18.06.mov)
 
 Recorded on iPhone 17 Pro Simulator.
 
-\</div>
+</div>
 
 ---
 
@@ -233,11 +232,13 @@ The application combines astronomy photography, soft cosmic colors, rounded card
 - Custom application icon and launch screen
 - Consistent interface components
 
-\<div align="center">
+<div align="center">
 
 
 
-\</div>
+</div>
+
+[View Figma Design](https://www.figma.com/design/AYA563pFgzMaBEpR2AuTz3/Untitled?node-id=0-1)
 
 ## 📲 Installation
 
@@ -283,7 +284,7 @@ The screenshot gallery demonstrates the main application screens, loading indica
 
 ## 👩🏻‍💻 Team
 
-\<div align="center">
+<div align="center">
 
 | Kengesbay Assiya | Mukhametzhan Aizhan |
 | :--------------: | :-----------------: |
@@ -291,7 +292,7 @@ The screenshot gallery demonstrates the main application screens, loading indica
 
 **All project components were developed collaboratively by both team members, including interface design, Swift implementation, API integration and application testing.**
 
-\</div>
+</div>
 
 ## 🎓 Academic Project
 
@@ -307,7 +308,7 @@ The project demonstrates practical knowledge of Swift, UIKit, networking, data p
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ✦ DearUniverse ✦
 
@@ -315,4 +316,4 @@ The project demonstrates practical knowledge of Swift, UIKit, networking, data p
 
 **Made with curiosity and a love for the universe.**
 
-\</div>
+</div>
